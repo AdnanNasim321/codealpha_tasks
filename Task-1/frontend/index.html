@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase — Modern Online Shopping</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="hero-eyebrow">NEW SEASON COLLECTION • CASH ON DELIVERY AVAILABLE</span>
+        <h1>Everyday essentials crafted for comfort, focus, and style.</h1>
+        <p>
+          Discover curated electronics, timeless wardrobe staples, smart accessories, and warm home &amp; living pieces delivered right to your door.
+        </p>
+        <div class="hero-actions">
+          <a href="/products.html" class="btn btn-primary btn-lg">Shop All Products</a>
+          <a href="#catalog-section" class="btn btn-secondary btn-lg">Browse Highlights</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-stat-grid">
+          <div class="hero-stat">
+            <strong>12+</strong>
+            <span>Curated Products</span>
+          </div>
+          <div class="hero-stat">
+            <strong>4.7&#9733;</strong>
+            <span>Avg Customer Rating</span>
+          </div>
+          <div class="hero-stat">
+            <strong>COD</strong>
+            <span>Pay on Delivery</span>
+          </div>
+          <div class="hero-stat">
+            <strong>24/7</strong>
+            <span>Order Tracking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Shop by category">
+      <div class="page-header" style="margin-bottom: 14px;">
+        <h2 style="margin: 0; font-size: 1.35rem;">Shop by Category</h2>
+        <a href="/products.html" class="btn btn-secondary btn-sm">View Full Catalog</a>
+      </div>
+      <div id="category-shortcuts" class="category-grid">
+        <button type="button" class="category-tile" data-category="Electronics">
+          <strong>Electronics</strong>
+          <span>Audio, wearables &amp; smart tech</span>
+        </button>
+        <button type="button" class="category-tile" data-category="Clothing">
+          <strong>Clothing</strong>
+          <span>Hoodies, jackets &amp; layers</span>
+        </button>
+        <button type="button" class="category-tile" data-category="Accessories">
+          <strong>Accessories</strong>
+          <span>Backpacks, eyewear &amp; leather</span>
+        </button>
+        <button type="button" class="category-tile" data-category="Home & Living">
+          <strong>Home &amp; Living</strong>
+          <span>Lighting, ceramics &amp; throws</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="catalog-section">
+      <div class="toolbar">
+        <div id="category-pills" class="category-pills"></div>
+        <div class="search-sort">
+          <input
+            id="search-input"
+            class="input search-input"
+            type="search"
+            placeholder="Search products by name..."
+            aria-label="Search products"
+          />
+          <select id="sort-select" class="select" aria-label="Sort products">
+            <option value="newest">Newest</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="catalog-status" style="margin-bottom: 14px; color: var(--text-subtle); font-size: 0.9rem;"></div>
+      <div id="product-grid" class="product-grid" aria-live="polite">
+        <div class="loading-state" style="grid-column: 1 / -1;">Loading products...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/catalog.js"></script>
+</body>
+</html>

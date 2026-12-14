@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — ShopEase</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <div class="card auth-card">
+      <h1 style="margin-top: 0; font-size: 1.6rem;">Create your account</h1>
+      <p style="color: var(--text-muted); margin-top: 4px;">Join ShopEase to place orders and track your deliveries.</p>
+
+      <div id="register-error" class="alert alert-error" style="display: none;"></div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="reg-name">Full Name</label>
+          <input id="reg-name" class="input" type="text" minlength="2" required placeholder="Alex Rivera" />
+        </div>
+        <div class="form-group">
+          <label for="reg-email">Email Address</label>
+          <input id="reg-email" class="input" type="email" required placeholder="alex@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="reg-password">Password (at least 6 characters)</label>
+          <input id="reg-password" class="input" type="password" minlength="6" required placeholder="Create a secure password" />
+        </div>
+        <button id="reg-submit-btn" type="submit" class="btn btn-primary btn-lg btn-full">Create Account</button>
+      </form>
+
+      <p style="margin: 18px 0 0; text-align: center; font-size: 0.9rem; color: var(--text-muted);">
+        Already have an account? <a href="/login.html" style="color: var(--primary); font-weight: 600;">Sign in</a>
+      </p>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+</html>

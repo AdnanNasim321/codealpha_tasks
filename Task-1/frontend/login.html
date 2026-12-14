@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — ShopEase</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <div class="card auth-card">
+      <h1 style="margin-top: 0; font-size: 1.6rem;">Welcome back</h1>
+      <p style="color: var(--text-muted); margin-top: 4px;">Sign in to your ShopEase account to manage orders and checkout faster.</p>
+
+      <div id="login-error" class="alert alert-error" style="display: none;"></div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" class="input" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" class="input" type="password" required placeholder="Enter your password" />
+        </div>
+        <button id="login-submit-btn" type="submit" class="btn btn-primary btn-lg btn-full">Login</button>
+      </form>
+
+      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); text-align: center;">
+        <button id="demo-login-fill" type="button" class="btn btn-secondary btn-sm" style="margin-bottom: 10px;">
+          Use Demo Customer (demo@shopease.com)
+        </button>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">
+          New to ShopEase? <a href="/register.html" style="color: var(--primary); font-weight: 600;">Create an account</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

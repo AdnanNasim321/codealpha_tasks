@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile — Lumina</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <header id="mobile-header" class="mobile-header"></header>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="sidebar"></aside>
+
+    <main class="main-wrapper">
+      <div class="content-single">
+        <section id="profile-header-card" class="card profile-header-card">
+          <div class="loading-state">
+            <div class="spinner"></div>
+            <p>Loading profile...</p>
+          </div>
+        </section>
+
+        <div class="section-header">
+          <h2 id="profile-posts-heading" class="section-title">Posts</h2>
+        </div>
+
+        <section id="profile-posts" class="posts-stack"></section>
+      </div>
+    </main>
+  </div>
+
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <script src="/js/toast.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/posts-ui.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "shopease-backend",
+  "version": "1.0.0",
+  "description": "ShopEase E-Commerce REST API with Express.js and MongoDB (Mongoose)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed/seedProducts.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "express",
+    "mongodb",
+    "mongoose",
+    "shopease"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}

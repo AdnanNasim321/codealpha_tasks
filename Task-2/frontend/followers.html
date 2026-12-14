@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Followers & Following — Lumina</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <header id="mobile-header" class="mobile-header"></header>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="sidebar"></aside>
+
+    <main class="main-wrapper">
+      <div class="content-single">
+        <div class="section-header">
+          <h1 id="network-owner-title" class="section-title">Network</h1>
+          <a id="back-to-profile" href="/profile.html" class="btn btn-secondary btn-sm">
+            Back to Profile
+          </a>
+        </div>
+
+        <section class="card card-padded">
+          <div class="tabs-bar" role="tablist">
+            <button
+              type="button"
+              id="tab-followers"
+              class="tab-btn active"
+              role="tab"
+            >
+              Followers (<span id="tab-followers-count">0</span>)
+            </button>
+            <button
+              type="button"
+              id="tab-following"
+              class="tab-btn"
+              role="tab"
+            >
+              Following (<span id="tab-following-count">0</span>)
+            </button>
+          </div>
+
+          <div id="network-users-list"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <script src="/js/toast.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/followers.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Feed — Lumina</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <header id="mobile-header" class="mobile-header"></header>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="sidebar"></aside>
+
+    <main class="main-wrapper">
+      <div class="content-grid">
+        <!-- Feed Column -->
+        <section aria-label="Social Media Feed">
+          <!-- Create Post Composer -->
+          <div class="card composer-card" id="create">
+            <form id="create-post-form">
+              <div class="composer-top">
+                <div id="composer-avatar"></div>
+                <textarea
+                  id="post-content-input"
+                  class="composer-textarea"
+                  placeholder="What's on your mind? Share a thought or photo..."
+                  maxlength="2000"
+                ></textarea>
+              </div>
+
+              <div id="image-preview-wrap" class="image-preview-wrap hidden">
+                <img id="image-preview" src="" alt="Selected post image preview" />
+                <button
+                  type="button"
+                  id="remove-image-btn"
+                  class="remove-preview-btn"
+                  title="Remove image"
+                  aria-label="Remove image"
+                >
+                  &times;
+                </button>
+              </div>
+
+              <div class="composer-actions">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <label for="post-image-input" class="upload-label">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    <span>Add Photo</span>
+                  </label>
+                  <input
+                    type="file"
+                    id="post-image-input"
+                    accept="image/png,image/jpeg,image/gif,image/webp"
+                    class="hidden"
+                  />
+                  <span id="post-char-count" class="post-timestamp">0 / 2000</span>
+                </div>
+
+                <button type="submit" id="create-post-btn" class="btn btn-primary btn-sm">
+                  Publish Post
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="section-header">
+            <h1 class="section-title">Latest Posts</h1>
+          </div>
+
+          <div id="feed-posts" class="posts-stack"></div>
+        </section>
+
+        <!-- Right Rail -->
+        <aside class="right-rail" aria-label="Profile and Discover People">
+          <div id="rail-user-card" class="card rail-card"></div>
+
+          <div class="card rail-card">
+            <div class="section-header" style="margin-bottom: 12px;">
+              <h2 class="section-title" style="font-size: 1rem;">Discover People</h2>
+            </div>
+
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input
+                type="search"
+                id="user-search-input"
+                class="form-control"
+                placeholder="Search username..."
+              />
+            </div>
+
+            <div id="discover-people-list" class="user-list">
+              <p class="post-timestamp">Loading people...</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <script src="/js/toast.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/posts-ui.js"></script>
+  <script src="/js/feed.js"></script>
+</body>
+</html>

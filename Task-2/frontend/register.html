@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — Lumina</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body class="auth-page">
+  <button
+    type="button"
+    class="btn btn-icon auth-theme-toggle"
+    data-theme-toggle
+    title="Toggle Light/Dark theme"
+    aria-label="Toggle theme"
+  >
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+  </button>
+
+  <main class="auth-card">
+    <div class="auth-header">
+      <div class="brand-icon">L</div>
+      <h1 class="auth-title">Join Lumina</h1>
+      <p class="auth-subtitle">Create your profile and start sharing moments.</p>
+    </div>
+
+    <div id="auth-error" class="form-error-banner hidden" role="alert"></div>
+
+    <form id="register-form" novalidate>
+      <div class="form-group">
+        <label for="reg-username" class="form-label">Username</label>
+        <input
+          type="text"
+          id="reg-username"
+          class="form-control"
+          placeholder="e.g. alex_dev"
+          minlength="3"
+          maxlength="30"
+          autocomplete="username"
+          required
+        />
+        <div class="form-hint">
+          <span>3–30 chars (letters, numbers, underscores)</span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="reg-email" class="form-label">Email Address</label>
+        <input
+          type="email"
+          id="reg-email"
+          class="form-control"
+          placeholder="you@example.com"
+          autocomplete="email"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="reg-password" class="form-label">Password</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="reg-password"
+            class="form-control"
+            placeholder="Minimum 6 characters"
+            minlength="6"
+            autocomplete="new-password"
+            required
+          />
+          <button
+            type="button"
+            class="password-toggle"
+            data-toggle-password="reg-password"
+          >
+            Show
+          </button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="reg-confirm-password" class="form-label">Confirm Password</label>
+        <input
+          type="password"
+          id="reg-confirm-password"
+          class="form-control"
+          placeholder="Re-enter your password"
+          minlength="6"
+          autocomplete="new-password"
+          required
+        />
+      </div>
+
+      <button type="submit" id="register-submit" class="btn btn-primary btn-block">
+        Create Account
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      Already have an account? <a href="/login.html">Sign in</a>
+    </div>
+  </main>
+
+  <script src="/js/toast.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

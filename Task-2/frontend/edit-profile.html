@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Profile — Lumina</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <header id="mobile-header" class="mobile-header"></header>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="sidebar"></aside>
+
+    <main class="main-wrapper">
+      <div class="content-single">
+        <div class="section-header">
+          <h1 class="section-title">Edit Profile</h1>
+          <a id="cancel-edit-btn" href="/profile.html" class="btn btn-secondary btn-sm">
+            Back to Profile
+          </a>
+        </div>
+
+        <section class="card card-padded">
+          <div id="edit-error" class="form-error-banner hidden" role="alert"></div>
+
+          <form id="edit-profile-form">
+            <div class="avatar-edit-row">
+              <div id="edit-avatar-preview"></div>
+              <div class="avatar-edit-actions">
+                <label for="edit-picture-input" class="btn btn-secondary btn-sm" style="cursor: pointer;">
+                  Upload New Photo
+                </label>
+                <input
+                  type="file"
+                  id="edit-picture-input"
+                  accept="image/png,image/jpeg,image/gif,image/webp"
+                  class="hidden"
+                />
+                <button
+                  type="button"
+                  id="remove-picture-btn"
+                  class="btn btn-danger-ghost btn-sm hidden"
+                >
+                  Remove Photo
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="edit-username" class="form-label">Username</label>
+              <input
+                type="text"
+                id="edit-username"
+                class="form-control"
+                minlength="3"
+                maxlength="30"
+                required
+              />
+              <div class="form-hint">
+                <span>3–30 characters (letters, numbers, underscores)</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="edit-bio" class="form-label">Bio</label>
+              <textarea
+                id="edit-bio"
+                class="form-control form-textarea"
+                placeholder="Tell people a little about yourself..."
+                maxlength="200"
+              ></textarea>
+              <div class="form-hint">
+                <span>Visible on your public profile</span>
+                <span id="bio-char-count">0 / 200</span>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 12px;">
+              <button type="submit" id="save-profile-btn" class="btn btn-primary">
+                Save Changes
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <script src="/js/toast.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/edit-profile.js"></script>
+</body>
+</html>
